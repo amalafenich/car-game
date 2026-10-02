@@ -18,7 +18,7 @@ Contrôles :
 import sys
 import cv2
 from gesture_detector import GestureDetector
-from bike_game import run_game
+from car_game import run_game
 
 
 # ─────────────────────────────────────────────
