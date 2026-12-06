@@ -2,7 +2,7 @@
 
 Jeu d'esquive en 2D contrôlé **par les gestes de la main** grâce à la webcam. Aucun clavier ni manette : la caméra détecte la main avec **MediaPipe**, le programme reconnaît le geste, et la voiture réagit en temps réel dans un jeu développé avec **Pygame**.
 
-**[Voir la vidéo de démonstration]([https://drive.google.com/file/d/1RDXavmYI7aQwOnuHDA-pn-LeowGz98J9/view?usp=sharing])**
+**[Voir la vidéo de démonstration](https://drive.google.com/file/d/1RDXavmYI7aQwOnuHDA-pn-LeowGz98J9/view?usp=sharing)**
 
 ---
 
